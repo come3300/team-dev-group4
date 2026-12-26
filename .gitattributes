@@ -1,0 +1,2 @@
+# Windows / Mac / Ubuntu のどれでも改行コードを LF に統一する
+* text=auto eol=lf
